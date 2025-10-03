@@ -74,6 +74,33 @@
 
 我们深信，通过这些努力，能够让更多中国用户体验到TradingAgents的强大功能，并为全球开源社区贡献中国智慧。
 
+## 🆕 最新功能：每日自动选股 (v0.1.9)
+
+### 📊 智能选股系统
+
+- ✅ **多策略选股**: 5种预定义策略（综合评分、技术强势、价值投资、量价配合、动量策略）
+- ✅ **自定义因子**: 支持自定义因子组合和权重配置
+- ✅ **定时任务**: 每日自动执行，支持多个时间点选股
+- ✅ **技术指标**: RSI、MACD、均线趋势、量价分析、动量指标等
+- ✅ **结果管理**: 自动保存JSON/CSV格式，完整执行历史记录
+- ✅ **命令行工具**: 简单易用的CLI工具，支持立即执行或定时调度
+
+**快速开始**:
+```bash
+# 运行演示
+python examples/stock_selection_demo.py
+
+# 立即执行选股
+python scripts/run_daily_selection.py --once
+
+# 启动定时调度器
+python scripts/run_daily_selection.py --start
+```
+
+📖 **详细文档**: [每日自动选股功能说明](README_STOCK_SELECTION.md) | [完整文档](docs/features/daily-stock-selection.md)
+
+---
+
 ## 🎯 详细功能列表 (v0.1.8)
 
 ### 🌐 Web界面与用户体验
